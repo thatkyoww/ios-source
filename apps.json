@@ -4,6 +4,46 @@
   "subtitle": "GitHub 릴리스 IPA 자동 소스",
   "apps": [
     {
+      "name": "YTKACE",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "itzzace",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-02T17:35:52Z",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.0/YTKACE_1.2.0_YouTube_21.47.6.ipa",
+          "size": 143520669
+        },
+        {
+          "version": "1.1.9",
+          "date": "2026-11-22T23:14:34Z",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.1.9/YTKACE_1.1.9_YouTube_21.47.6.ipa",
+          "size": 143414110
+        },
+        {
+          "version": "1.1.8",
+          "date": "2026-11-15T20:23:33Z",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.1.8/YTKACE_1.1.8_YouTube_21.46.3.ipa",
+          "size": 141821255
+        },
+        {
+          "version": "1.1.7",
+          "date": "2026-11-10T21:54:48Z",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.1.7/YTKACE_1.1.7_YouTube_21.45.4.ipa",
+          "size": 140303052
+        },
+        {
+          "version": "1.1.5",
+          "date": "2026-11-03T22:13:29Z",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.1.5/YTKACE_1.1.5_YouTube_21.44.4.ipa",
+          "size": 139496330
+        }
+      ],
+      "subtitle": "YouTube enhancer (SponsorBlock, downloads, background playback)",
+      "localizedDescription": "Tracks the latest release IPA of itzzace/ytkace on GitHub. Standard build only (latest YouTube base); the iOS16 variant is excluded.",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/ce/45/14ce45d8-5ca6-1dfa-c4a5-4660061cf213/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
       "name": "X (NFB+TWI)",
       "bundleIdentifier": "com.atebits.Tweetie2",
       "developerName": "@ipavault",
@@ -34,46 +74,6 @@
       "subtitle": "Alan 레포 TORVPN 미러",
       "localizedDescription": "Mirrors TORVPN (Subscription Unlocked build) listed in Alan's Gigantic Repo (lite). Latest version only.",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/9b/5f/219b5f48-0de9-90e9-d6e6-c9bffc5cb243/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.jpeg/512x512bb.jpg"
-    },
-    {
-      "name": "YTKACE",
-      "bundleIdentifier": "com.google.ios.youtube",
-      "developerName": "itzzace",
-      "versions": [
-        {
-          "version": "1.1.9",
-          "date": "2026-11-22T23:14:34Z",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.1.9/YTKACE_1.1.9_YouTube_21.47.6.ipa",
-          "size": 143414110
-        },
-        {
-          "version": "1.1.8",
-          "date": "2026-11-15T20:23:33Z",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.1.8/YTKACE_1.1.8_YouTube_21.46.3.ipa",
-          "size": 141821255
-        },
-        {
-          "version": "1.1.7",
-          "date": "2026-11-10T21:54:48Z",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.1.7/YTKACE_1.1.7_YouTube_21.45.4.ipa",
-          "size": 140303052
-        },
-        {
-          "version": "1.1.5",
-          "date": "2026-11-03T22:13:29Z",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.1.5/YTKACE_1.1.5_YouTube_21.44.4.ipa",
-          "size": 139496330
-        },
-        {
-          "version": "1.1.4",
-          "date": "2026-10-25T17:33:06Z",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.1.4/YTKACE_1.1.4_YouTube_21.42.4.ipa",
-          "size": 138006169
-        }
-      ],
-      "subtitle": "YouTube enhancer (SponsorBlock, downloads, background playback)",
-      "localizedDescription": "Tracks the latest release IPA of itzzace/ytkace on GitHub. Standard build only (latest YouTube base); the iOS16 variant is excluded.",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/ce/45/14ce45d8-5ca6-1dfa-c4a5-4660061cf213/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Google Photos (Gunshot)",
