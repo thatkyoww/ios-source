@@ -4,6 +4,38 @@
   "subtitle": "GitHub 릴리스 IPA 자동 소스",
   "apps": [
     {
+      "name": "X (NFB+TWI)",
+      "bundleIdentifier": "com.atebits.Tweetie2",
+      "developerName": "@ipavault",
+      "versions": [
+        {
+          "version": "12.49",
+          "date": "2026-12-03T00:00:00+00:00",
+          "downloadURL": "https://fastsign.dev/d/8ixtqygn/ipavault/1643-X%2012.49%20NFB+TWI%207.4.0%20%5B@ipavault%5D.ipa",
+          "size": 286824149
+        }
+      ],
+      "subtitle": "Alan 레포 NFB+TWI 합본 미러",
+      "localizedDescription": "Mirrors the X (NFB+TWI) combo build — NeoFreeBird + TWIGalaxy by @ipavault — from Alan's Gigantic Repo (lite). Latest version only.",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/ed/ad/30edad77-18a2-4e44-1276-1e530ff10d74/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Reddit (RedditFilter)",
+      "bundleIdentifier": "com.reddit.Reddit",
+      "developerName": "@ipavault",
+      "versions": [
+        {
+          "version": "2026.48.1",
+          "date": "2026-12-03T00:00:00+00:00",
+          "downloadURL": "https://fastsign.dev/d/8ixtqygn/ipavault/1651-Reddit%202026.48.1%20%28RedditFilter%29%20%5B@ipavault%5D.ipa",
+          "size": 157288540
+        }
+      ],
+      "subtitle": "Alan 레포 RedditFilter 빌드 미러",
+      "localizedDescription": "Mirrors the Reddit (RedditFilter build by @ipavault) from Alan's Gigantic Repo (lite). Latest version only.",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/5d/4f/075d4fc3-9818-1565-cbf4-75c49455eb45/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+    },
+    {
       "name": "YTKACE",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "itzzace",
@@ -42,38 +74,6 @@
       "subtitle": "YouTube enhancer (SponsorBlock, downloads, background playback)",
       "localizedDescription": "Tracks the latest release IPA of itzzace/ytkace on GitHub. Standard build only (latest YouTube base); the iOS16 variant is excluded.",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/ce/45/14ce45d8-5ca6-1dfa-c4a5-4660061cf213/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
-    },
-    {
-      "name": "X (NFB+TWI)",
-      "bundleIdentifier": "com.atebits.Tweetie2",
-      "developerName": "@ipavault",
-      "versions": [
-        {
-          "version": "12.48",
-          "date": "2026-12-02T00:00:00+00:00",
-          "downloadURL": "https://fastsign.dev/d/5081vxms/ipavault/1612-X%2012.48%20NFB+TWI%207.4.0%20%5B@ipavault%5D.ipa",
-          "size": 286018093
-        }
-      ],
-      "subtitle": "Alan 레포 NFB+TWI 합본 미러",
-      "localizedDescription": "Mirrors the X (NFB+TWI) combo build — NeoFreeBird + TWIGalaxy by @ipavault — from Alan's Gigantic Repo (lite). Latest version only.",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/ed/ad/30edad77-18a2-4e44-1276-1e530ff10d74/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg"
-    },
-    {
-      "name": "Reddit (RedditFilter)",
-      "bundleIdentifier": "com.reddit.Reddit",
-      "developerName": "@ipavault",
-      "versions": [
-        {
-          "version": "2026.48.0",
-          "date": "2026-12-02T00:00:00+00:00",
-          "downloadURL": "https://fastsign.dev/d/5081vxms/ipavault/1630-Reddit%202026.48.0%20%28RedditFilter%29%20%5B@ipavault%5D.ipa",
-          "size": 157271997
-        }
-      ],
-      "subtitle": "Alan 레포 RedditFilter 빌드 미러",
-      "localizedDescription": "Mirrors the Reddit (RedditFilter build by @ipavault) from Alan's Gigantic Repo (lite). Latest version only.",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/5d/4f/075d4fc3-9818-1565-cbf4-75c49455eb45/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Tor VPN",
