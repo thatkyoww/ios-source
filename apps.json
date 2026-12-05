@@ -4,6 +4,22 @@
   "subtitle": "GitHub 릴리스 IPA 자동 소스",
   "apps": [
     {
+      "name": "Google Photos (Gunshot)",
+      "bundleIdentifier": "com.google.photos",
+      "developerName": "@ipavault",
+      "versions": [
+        {
+          "version": "8.3.0",
+          "date": "2026-12-05T00:00:00+00:00",
+          "downloadURL": "https://fastsign.dev/d/wzwmp7a9/ipavault/1666-Google%20Photos%208.3.0%20%28Gunshot%29%20%5B@ipavault%5D.ipa",
+          "size": 172564455
+        }
+      ],
+      "subtitle": "Alan 레포 Gunshot 빌드 미러",
+      "localizedDescription": "Mirrors Google Photos with the Gunshot tweak (by @ipavault) from Alan's Gigantic Repo (lite). Latest version only.",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d2/0f/08/d20f08ff-dcf8-11d6-c65d-8b388413f543/Photos-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
       "name": "Tor VPN",
       "bundleIdentifier": "com.youssef.developer.Full-Browser",
       "developerName": "AppTesters IPA Repo",
@@ -90,22 +106,6 @@
       "subtitle": "YouTube enhancer (SponsorBlock, downloads, background playback)",
       "localizedDescription": "Tracks the latest release IPA of itzzace/ytkace on GitHub. Standard build only (latest YouTube base); the iOS16 variant is excluded.",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/ce/45/14ce45d8-5ca6-1dfa-c4a5-4660061cf213/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
-    },
-    {
-      "name": "Google Photos (Gunshot)",
-      "bundleIdentifier": "com.google.photos",
-      "developerName": "@ipavault",
-      "versions": [
-        {
-          "version": "8.2.0",
-          "date": "2026-11-20T00:00:00+00:00",
-          "downloadURL": "https://fastsign.dev/d/41dupptp/ipavault/1453-GooglePhotos%208.2.0%20%28Gunshot%29%20%5B@ipavault%5D.ipa",
-          "size": 176041160
-        }
-      ],
-      "subtitle": "Alan 레포 Gunshot 빌드 미러",
-      "localizedDescription": "Mirrors Google Photos with the Gunshot tweak (by @ipavault) from Alan's Gigantic Repo (lite). Latest version only.",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d2/0f/08/d20f08ff-dcf8-11d6-c65d-8b388413f543/Photos-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Infuse (Plus)",
