@@ -4,6 +4,22 @@
   "subtitle": "GitHub 릴리스 IPA 자동 소스",
   "apps": [
     {
+      "name": "X (NFB+TWI)",
+      "bundleIdentifier": "com.atebits.Tweetie2",
+      "developerName": "@ipavault",
+      "versions": [
+        {
+          "version": "12.51",
+          "date": "2026-12-10T00:00:00+00:00",
+          "downloadURL": "https://fastsign.dev/d/vts7cfcg/ipavault/1796-X%2012.51%20NFB+TWI%207.4.0%20%5B@ipavault%5D.ipa",
+          "size": 267199517
+        }
+      ],
+      "subtitle": "Alan 레포 NFB+TWI 합본 미러",
+      "localizedDescription": "Mirrors the X (NFB+TWI) combo build — NeoFreeBird + TWIGalaxy by @ipavault — from Alan's Gigantic Repo (lite). Latest version only.",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/ed/ad/30edad77-18a2-4e44-1276-1e530ff10d74/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
       "name": "Reddit (RedditFilter)",
       "bundleIdentifier": "com.reddit.Reddit",
       "developerName": "@ipavault",
@@ -90,22 +106,6 @@
       "subtitle": "Alan 레포 Gunshot 빌드 미러",
       "localizedDescription": "Mirrors Google Photos with the Gunshot tweak (by @ipavault) from Alan's Gigantic Repo (lite). Latest version only.",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d2/0f/08/d20f08ff-dcf8-11d6-c65d-8b388413f543/Photos-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/512x512bb.jpg"
-    },
-    {
-      "name": "X (NFB+TWI)",
-      "bundleIdentifier": "com.atebits.Tweetie2",
-      "developerName": "@ipavault",
-      "versions": [
-        {
-          "version": "12.49",
-          "date": "2026-12-03T00:00:00+00:00",
-          "downloadURL": "https://fastsign.dev/d/8ixtqygn/ipavault/1643-X%2012.49%20NFB+TWI%207.4.0%20%5B@ipavault%5D.ipa",
-          "size": 286824149
-        }
-      ],
-      "subtitle": "Alan 레포 NFB+TWI 합본 미러",
-      "localizedDescription": "Mirrors the X (NFB+TWI) combo build — NeoFreeBird + TWIGalaxy by @ipavault — from Alan's Gigantic Repo (lite). Latest version only.",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/ed/ad/30edad77-18a2-4e44-1276-1e530ff10d74/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Infuse (Plus)",
