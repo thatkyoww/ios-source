@@ -4,6 +4,22 @@
   "subtitle": "GitHub 릴리스 IPA 자동 소스",
   "apps": [
     {
+      "name": "SODA",
+      "bundleIdentifier": "com.snowcorp.soda",
+      "developerName": "SNOW",
+      "versions": [
+        {
+          "version": "10.6.0",
+          "date": "2026-12-18T00:00:00+00:00",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/SODA_10.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 195454462
+        }
+      ],
+      "subtitle": "소다 카메라 — AppTesters 최신 버전 미러",
+      "localizedDescription": "Mirrors the latest SODA (Subscription Unlocked build) from the AppTesters IPA Repo. Latest version only.",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.snowcorp.soda.png"
+    },
+    {
       "name": "X (NFB+TWI)",
       "bundleIdentifier": "com.atebits.Tweetie2",
       "developerName": "@ipavault",
@@ -122,22 +138,6 @@
       "subtitle": "Alan 레포 Infuse Plus 빌드 미러",
       "localizedDescription": "Mirrors Infuse (Plus 2.6.1 build by @ipavault) from Alan's Gigantic Repo (lite). Latest version only.",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/7f/51/a17f51d9-0071-ca29-9b94-d4c82637c34f/AppIcon-0-0-1x_U007epad-0-11-0-0-0-0-85-220.png/512x512bb.jpg"
-    },
-    {
-      "name": "SODA",
-      "bundleIdentifier": "com.snowcorp.soda",
-      "developerName": "SNOW",
-      "versions": [
-        {
-          "version": "10.5.0",
-          "date": "2026-11-13T00:00:00+00:00",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-11-2026/SODA_10.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-          "size": 182206025
-        }
-      ],
-      "subtitle": "소다 카메라 — AppTesters 최신 버전 미러",
-      "localizedDescription": "Mirrors the latest SODA (Subscription Unlocked build) from the AppTesters IPA Repo. Latest version only.",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.snowcorp.soda.png"
     }
   ],
   "news": []
